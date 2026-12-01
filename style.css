@@ -1,5 +1,5 @@
     /* # Définit la palette sobre demandée et ses couleurs réutilisables. */
-    :root { --fond: #f8fafc ; --blanc: #ffffff; --bordure: #e2e8f0; --texte: #00813a; --accent: #00b7ff; }
+    :root { --fond: #a7a7a7 ; --blanc: #a7a7a7; --bordure: #000000; --texte: #003d0f; --accent: #000dc5; }
     /* # Applique une base simple et lisible à toute la page. */
     * { box-sizing: border-box; }
     /* # Règle les couleurs, la police et les espacements généraux. */
